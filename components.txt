@@ -1,0 +1,8 @@
+Components (based on the supplied sketch)
+- Arduino board supporting SoftwareSerial (UNO-style pin mapping)
+- Bluetooth serial module (exact model not specified; HC-05/HC-06 are common examples)
+- Relay module
+- Fan with suitable external power supply
+- ST7735 TFT display breakout
+- Jumper wires
+- USB cable for programming
