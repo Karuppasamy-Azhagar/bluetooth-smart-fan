@@ -93,7 +93,7 @@ The firmware configures Bluetooth serial at 9600 baud.
 
 ## Project Author
 
-Karuppasamy Azhagar — Second-Year Electronics and Communication Engineering student.
+Karuppasamy Azhagar — Electronics and Communication Engineering graduate.
 
 ## Source-Code Pin Mapping Reference
 
