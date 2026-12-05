@@ -93,16 +93,22 @@ The firmware configures Bluetooth serial at 9600 baud.
 
 ## Project Author
 
-Karuppasamy Azhagar — Electronics and Communication Engineering graduate.
+Karuppasamy Azhagar — Second-Year B.E. Electronics and Communication Engineering Student.
 
 ## Source-Code Pin Mapping Reference
 
 The pin tables above match the definitions in `Bluetooth_Smart_Fan.ino`: SoftwareSerial uses D2 (Arduino RX) and D6 (Arduino TX), relay output is D8, and the ST7735 display uses CS D5, DC D4, RESET D3, MOSI D11 and SCK D13. The display's VCC, backlight and relay supply must follow the exact module ratings.
 
+## Circuit Diagram
+
+![Bluetooth smart fan circuit diagram](CIRCUIT%20DIAGRAM%20(2).png)
+
+[Open circuit diagram](CIRCUIT%20DIAGRAM%20(2).png)
+
 ## Real-Time Working Images
 
-![Bluetooth smart fan hardware photo 1](WhatsApp%20Image%202026-12-04%20at%2011.11.33%20PM.jpeg)
+![Bluetooth smart fan real-time working image 1](REAL%20TIME%20IMAGES%20(2).jpeg)
 
-![Bluetooth smart fan hardware photo 2](WhatsApp%20Image%202026-12-04%20at%2011.11.34%20PM.jpeg)
+![Bluetooth smart fan real-time working image 2](REAL%20TIME%20IMAGES%20(3).jpeg)
 
-![Bluetooth smart fan hardware photo 3](WhatsApp%20Image%202026-12-04%20at%2011.11.44%20PM.jpeg)
+
