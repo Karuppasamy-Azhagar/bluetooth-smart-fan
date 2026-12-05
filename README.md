@@ -94,3 +94,8 @@ The firmware configures Bluetooth serial at 9600 baud.
 ## Project Author
 
 Karuppasamy Azhagar — Second-Year Electronics and Communication Engineering student.
+## Circuit Diagram
+
+![Bluetooth smart fan wiring](circuit/bluetooth-smart-fan-wiring.svg)
+
+[Open wiring diagram](circuit/bluetooth-smart-fan-wiring.svg)
